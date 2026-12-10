@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solicite um atendimento jurídico pelo WhatsApp.">
+  <meta name="theme-color" content="#10100f">
+  <title>Agendamento | Ruthyeli Advocacia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="../../index.html" aria-label="Ruthyeli Advocacia - página inicial">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-name">Ruthyeli <span>Advocacia</span></span>
+      </a>
+      <a class="nav-contact" href="../../index.html">← Página inicial</a>
+    </div>
+  </header>
+  <main class="content-page section-wrap" id="conteudo">
+    <div class="container reading-layout appointment-layout">
+      <p class="eyebrow"><span></span> Primeiro contato</p>
+      <h1>Solicite um <em>atendimento.</em></h1>
+      <p class="page-lead">Preencha somente as informações necessárias para pedir um horário. O formulário prepara uma mensagem para o WhatsApp; nada é enviado até você confirmar o envio no aplicativo.</p>
+
+      <form class="appointment-form" id="appointment-form">
+        <label for="appointment-name">Seu nome</label>
+        <input id="appointment-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+
+        <label for="appointment-date">Data de preferência</label>
+        <input id="appointment-date" name="date" type="date" required>
+
+        <label for="appointment-period">Período de preferência</label>
+        <select id="appointment-period" name="period" required>
+          <option value="">Selecione uma opção</option>
+          <option value="Manhã">Manhã</option>
+          <option value="Tarde">Tarde</option>
+          <option value="Sem preferência">Sem preferência</option>
+        </select>
+
+        <label for="appointment-format">Modalidade desejada</label>
+        <select id="appointment-format" name="format" required>
+          <option value="">Selecione uma opção</option>
+          <option value="Presencial">Presencial</option>
+          <option value="Online">Online</option>
+          <option value="A combinar">A combinar</option>
+        </select>
+
+        <button class="button button-primary" type="submit">Continuar pelo WhatsApp <span aria-hidden="true">↗</span></button>
+      </form>
+
+      <p class="appointment-status" id="appointment-status" role="status" aria-live="polite"></p>
+      <a class="text-link appointment-fallback" id="appointment-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Se o WhatsApp não abriu, toque aqui para continuar <span aria-hidden="true">↗</span></a>
+      <a class="text-link appointment-confirmation" id="appointment-confirmation-link" href="confirmacao.html" hidden>Já enviei a mensagem <span aria-hidden="true">↗</span></a>
+
+      <div class="draft-notice">
+        <strong>Importante:</strong> solicitar um horário não confirma a consulta. O escritório precisa responder e confirmar a disponibilidade. Não inclua detalhes do seu caso nem dados sensíveis neste formulário.
+      </div>
+      <p class="privacy-inline">Consulte a <a href="politica-privacidade.html">Política de Privacidade</a> e os <a href="termos-de-uso.html">Termos de Uso</a>.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">R</span><span class="brand-name">Ruthyeli <span>Advocacia</span></span></a>
+      <a class="text-link" href="faq.html">Perguntas frequentes <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container legal-notice"><p>Seu pedido de horário depende de confirmação do escritório.</p></div>
+  </footer>
+</body>
+</html>

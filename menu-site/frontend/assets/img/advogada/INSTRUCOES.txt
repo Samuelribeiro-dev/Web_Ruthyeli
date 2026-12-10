@@ -1,0 +1,6 @@
+FOTO PROFISSIONAL DA ADVOGADA
+
+Coloque a foto nesta pasta com o nome:
+- advogada.jpg
+
+O espaco reservado para essa foto fica na secao "Sobre" da pagina inicial.
